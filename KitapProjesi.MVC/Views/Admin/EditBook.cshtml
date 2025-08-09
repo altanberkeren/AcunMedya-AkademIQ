@@ -1,0 +1,236 @@
+@model KitapProjesi.MVC.Models.BookViewModel
+@{
+    ViewData["Title"] = "Kitap Düzenle";
+}
+
+<div class="container">
+    <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a asp-action="Index">Admin Panel</a></li>
+                    <li class="breadcrumb-item"><a asp-action="Books">Kitap Yönetimi</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Kitap Düzenle</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-12">
+            <h1 class="text-center">@ViewData["PageTitle"]</h1>
+            <p class="text-center text-muted">@ViewData["Subtitle"]</p>
+        </div>
+    </div>
+
+    
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-edit me-2"></i>Kitap Bilgilerini Düzenle</h5>
+                </div>
+                <div class="card-body">
+                    @if (TempData["SuccessMessage"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="fas fa-check-circle me-2"></i>@TempData["SuccessMessage"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+                    @if (TempData["WarningMessage"] != null)
+                    {
+                        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                            <i class="fas fa-exclamation-triangle me-2"></i>@TempData["WarningMessage"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+                    @if (TempData["ErrorMessage"] != null)
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <i class="fas fa-exclamation-triangle me-2"></i>@TempData["ErrorMessage"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <form asp-controller="Admin" asp-action="UpdateBook" method="post" enctype="multipart/form-data">
+                        <input type="hidden" name="bookId" value="@Model.Id">
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="title" class="form-label">Kitap Başlığı *</label>
+                                    <input type="text" class="form-control" id="title" name="title" value="@Model.Title" required>
+                                    <div class="form-text">Kitabın tam adını girin</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="author" class="form-label">Yazar *</label>
+                                    <input type="text" class="form-control" id="author" name="author" value="@Model.Author" required>
+                                    <div class="form-text">Yazar adı ve soyadı</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="categoryId" class="form-label">Kategori *</label>
+                                    <select class="form-select" id="categoryId" name="categoryId" required>
+                                        <option value="">Kategori Seçin</option>
+                                        @foreach (var category in ViewBag.Categories as List<KitapProjesi.MVC.Models.CategoryViewModel>)
+                                        {
+                                            if (category.Id == Model.CategoryId)
+                                            {
+                                                <option value="@category.Id" selected>@category.Name</option>
+                                            }
+                                            else
+                                            {
+                                                <option value="@category.Id">@category.Name</option>
+                                            }
+                                        }
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="price" class="form-label">Fiyat *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">₺</span>
+                                        <input type="number" class="form-control" id="price" name="price" value="@Model.Price" step="0.01" min="0" required>
+                                    </div>
+                                    <div class="form-text">Kitabın satış fiyatı</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="stockQuantity" class="form-label">Stok Miktarı *</label>
+                                    <input type="number" class="form-control" id="stockQuantity" name="stockQuantity" value="@Model.StockQuantity" min="0" required>
+                                    <div class="form-text">Mevcut stok adedi</div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="description" class="form-label">Açıklama</label>
+                                    <textarea class="form-control" id="description" name="description" rows="5" placeholder="Kitap hakkında detaylı açıklama...">@Model.Description</textarea>
+                                    <div class="form-text">Kitabın içeriği ve özellikleri</div>
+                                </div>
+
+
+
+                                <div class="mb-3">
+                                    <label for="imageFile" class="form-label">Yeni Resim Dosyası</label>
+                                    <input type="file" class="form-control" id="imageFile" name="imageFile" accept="image/*">
+                                    <div class="form-text">Yeni bir kapak resmi yüklemek için seçin</div>
+                                </div>
+
+                                
+                                @if (Model.HasPhoto)
+                                {
+                                    <div class="mb-3">
+                                        <label class="form-label">Mevcut Resim</label>
+                                        <div class="border rounded p-2 text-center">
+                                            <img src="@Url.Action("GetBookPhoto", "Photos", new { bookId = Model.Id })" 
+                                                 alt="@Model.Title" class="img-fluid rounded" style="max-height: 200px;">
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="d-flex justify-content-between">
+                                    <a asp-action="Books" class="btn btn-secondary">
+                                        <i class="fas fa-arrow-left me-2"></i>Geri Dön
+                                    </a>
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="fas fa-save me-2"></i>Değişiklikleri Kaydet
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+$(document).ready(function() {
+    console.log('EditBook page loaded');
+    
+    // Form validation
+    $('form').on('submit', function(e) {
+        var isValid = true;
+        var title = $('#title').val().trim();
+        var author = $('#author').val().trim();
+        var categoryId = $('#categoryId').val();
+        var price = $('#price').val();
+        var stockQuantity = $('#stockQuantity').val();
+        
+        if (!title) {
+            $('#title').addClass('is-invalid');
+            isValid = false;
+        } else {
+            $('#title').removeClass('is-invalid');
+        }
+        
+        if (!author) {
+            $('#author').addClass('is-invalid');
+            isValid = false;
+        } else {
+            $('#author').removeClass('is-invalid');
+        }
+        
+        if (!categoryId) {
+            $('#categoryId').addClass('is-invalid');
+            isValid = false;
+        } else {
+            $('#categoryId').removeClass('is-invalid');
+        }
+        
+        if (!price || price <= 0) {
+            $('#price').addClass('is-invalid');
+            isValid = false;
+        } else {
+            $('#price').removeClass('is-invalid');
+        }
+        
+        if (stockQuantity === '' || stockQuantity < 0) {
+            $('#stockQuantity').addClass('is-invalid');
+            isValid = false;
+        } else {
+            $('#stockQuantity').removeClass('is-invalid');
+        }
+        
+        if (!isValid) {
+            e.preventDefault();
+            return false;
+        }
+    });
+    
+    // Real-time validation
+    $('#title, #author').on('input', function() {
+        if ($(this).val().trim()) {
+            $(this).removeClass('is-invalid');
+        }
+    });
+    
+    $('#categoryId').on('change', function() {
+        if ($(this).val()) {
+            $(this).removeClass('is-invalid');
+        }
+    });
+    
+    $('#price').on('input', function() {
+        if ($(this).val() > 0) {
+            $(this).removeClass('is-invalid');
+        }
+    });
+    
+    $('#stockQuantity').on('input', function() {
+        if ($(this).val() >= 0) {
+            $(this).removeClass('is-invalid');
+        }
+    });
+});
+</script>

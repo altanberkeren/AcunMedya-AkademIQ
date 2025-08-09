@@ -1,0 +1,123 @@
+@model KitapProjesi.MVC.Models.CategoryViewModel
+@{
+    ViewData["Title"] = "Kategori Detayı";
+}
+
+<div class="container">
+    @if (TempData["LastViewedCategory"] != null)
+    {
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <i class="fas fa-info-circle"></i> Son görüntülenen kategori: <strong>@TempData["LastViewedCategory"]</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-body">
+                    <h1 class="card-title">@ViewData["PageTitle"]</h1>
+                    <h3 class="text-muted">@ViewData["CategoryDescription"]</h3>
+                    
+                    <hr />
+                    
+                    <div class="row mb-3">
+                        <div class="col-sm-4"><strong>Kategori ID:</strong></div>
+                        <div class="col-sm-8">@ViewBag.CategoryId</div>
+                    </div>
+                    
+                    <div class="row mb-3">
+                        <div class="col-sm-4"><strong>Kitap Sayısı:</strong></div>
+                        <div class="col-sm-8">
+                            <span class="badge bg-primary">@ViewBag.BookCount kitap</span>
+                        </div>
+                    </div>
+                    
+                    <hr />
+                    
+                    <a href="@Url.Action("Index", "Categories")" class="btn btn-outline-primary">
+                        <i class="fas fa-arrow-left"></i> Tüm Kategorilere Dön
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (ViewBag.CategoryBooks != null && ((List<KitapProjesi.MVC.Models.BookViewModel>)ViewBag.CategoryBooks).Any())
+    {
+        <div class="row">
+            <div class="col-md-12">
+                <h2>Bu Kategorideki Kitaplar</h2>
+                <hr />
+            </div>
+        </div>
+        
+        <div class="row">
+            @foreach (var book in (List<KitapProjesi.MVC.Models.BookViewModel>)ViewBag.CategoryBooks)
+            {
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        @if (book.HasPhoto)
+                        {
+                            <img src="@Url.Action("GetBookPhoto", "Photos", new { bookId = book.Id })" class="card-img-top" alt="@book.Title" style="height: 300px; object-fit: cover;">
+                        }
+
+                        else
+                        {
+                            <div class="card-img-top d-flex align-items-center justify-content-center bg-light" style="height: 300px;">
+                                <i class="fas fa-book fa-3x text-muted"></i>
+                            </div>
+                        }
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">@book.Title</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">@book.Author</h6>
+                            <p class="card-text"><strong>Fiyat:</strong> @book.Price.ToString("C")</p>
+                            <p class="card-text"><strong>Stok:</strong> @book.StockQuantity adet</p>
+                            <p class="card-text text-truncate">@book.Description</p>
+                            
+                            <div class="mt-auto">
+                                <div class="d-grid gap-2">
+                                    <a href="@Url.Action("Details", "Books", new { id = book.Id })" class="btn btn-primary">
+                                        <i class="fas fa-eye"></i> Detaylar
+                                    </a>
+                                    <form asp-controller="Cart" asp-action="AddToCart" method="post" style="display: inline;">
+                                        <input type="hidden" name="bookId" value="@book.Id" />
+                                        <input type="hidden" name="quantity" value="1" />
+                                        <button type="submit" class="btn btn-success">
+                                            <i class="fas fa-shopping-cart"></i> Sepete Ekle
+                                        </button>
+                                    </form>
+                                    <button class="btn btn-outline-danger" onclick="addToFavorites(@book.Id)">
+                                        <i class="fas fa-heart"></i> Favorilere Ekle
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            <div class="col-md-12">
+                <div class="alert alert-warning text-center" role="alert">
+                    <i class="fas fa-exclamation-triangle"></i> Bu kategoride henüz kitap bulunmuyor.
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<script>
+function addToCart(bookId) {
+    // TODO: Sepet işlevselliğini uygula
+    alert('Kitap sepete eklendi!');
+}
+
+function addToFavorites(bookId) {
+    // TODO: Favoriler işlevselliğini uygula
+    alert('Kitap favorilere eklendi!');
+}
+</script> 

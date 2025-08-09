@@ -1,0 +1,280 @@
+﻿@model List<KitapProjesi.MVC.Models.BookViewModel>
+@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+
+<div class="hero-section bg-gradient-primary text-white py-5 mb-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">KitapDünyası'na Hoş Geldiniz</h1>
+                <p class="lead mb-4">Binlerce kitap arasından size en uygun olanını bulun. Hızlı kargo, güvenli ödeme ve müşteri memnuniyeti garantisi.</p>
+                <div class="d-flex gap-3">
+                    <a href="@Url.Action("Index", "Books")" class="btn btn-light btn-lg">
+                        <i class="fas fa-book-open me-2"></i>Kitapları Keşfet
+                    </a>
+                    <a href="@Url.Action("Index", "Categories")" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-tags me-2"></i>Kategoriler
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <i class="fas fa-books fa-8x opacity-75"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mb-5">
+    <div class="row g-4">
+        <div class="col-md-3">
+            <div class="text-center">
+                <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                    <i class="fas fa-truck fa-2x"></i>
+                </div>
+                <h5>Hızlı Kargo</h5>
+                <p class="text-muted">24 saat içinde kargoda</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="text-center">
+                <div class="bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                    <i class="fas fa-shield-alt fa-2x"></i>
+                </div>
+                <h5>Güvenli Ödeme</h5>
+                <p class="text-muted">SSL sertifikalı ödeme</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="text-center">
+                <div class="bg-warning text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                    <i class="fas fa-undo fa-2x"></i>
+                </div>
+                <h5>Kolay İade</h5>
+                <p class="text-muted">14 gün içinde iade</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="text-center">
+                <div class="bg-info text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                    <i class="fas fa-headset fa-2x"></i>
+                </div>
+                <h5>7/24 Destek</h5>
+                <p class="text-muted">Müşteri hizmetleri</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">Popüler Kategoriler</h2>
+        </div>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card category-card hover-lift">
+                <div class="card-body text-center">
+                    <i class="fas fa-book fa-4x text-primary mb-3"></i>
+                    <h5 class="card-title">Roman</h5>
+                    <p class="card-text text-muted">Klasik ve modern romanlar</p>
+                    <a href="#" class="btn btn-outline-primary">Keşfet</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card category-card hover-lift">
+                <div class="card-body text-center">
+                    <i class="fas fa-rocket fa-4x text-success mb-3"></i>
+                    <h5 class="card-title">Bilim Kurgu</h5>
+                    <p class="card-text text-muted">Gelecek ve teknoloji</p>
+                    <a href="#" class="btn btn-outline-success">Keşfet</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card category-card hover-lift">
+                <div class="card-body text-center">
+                    <i class="fas fa-landmark fa-4x text-warning mb-3"></i>
+                    <h5 class="card-title">Tarih</h5>
+                    <p class="card-text text-muted">Geçmiş ve araştırma</p>
+                    <a href="#" class="btn btn-outline-warning">Keşfet</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">Öne Çıkan Kitaplar</h2>
+        </div>
+    </div>
+    <div class="row">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var book in Model.Take(6))
+            {
+                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                    <div class="card h-100 hover-lift position-relative">
+                        
+                        @if (book.Price > 50)
+                        {
+                            <div class="discount-badge">%20</div>
+                        }
+                        
+                        
+                        <div class="position-relative overflow-hidden">
+                            @if (book.HasPhoto)
+                            {
+                                <img src="@Url.Action("GetBookPhoto", "Photos", new { bookId = book.Id })" 
+                                     class="card-img-top" alt="@book.Title" 
+                                     style="height: 200px; object-fit: cover;">
+                            }
+
+                            else
+                            {
+                                <div class="card-img-top d-flex align-items-center justify-content-center bg-light" 
+                                     style="height: 200px;">
+                                    <i class="fas fa-book fa-3x text-muted"></i>
+                                </div>
+                            }
+                        </div>
+                        
+                        <div class="card-body d-flex flex-column">
+                            <span class="category-tag mb-2">@book.CategoryName</span>
+                            <h6 class="card-title">@book.Title</h6>
+                            <p class="author-name mb-2">@book.Author</p>
+                            
+                            <div class="mb-3">
+                                @if (book.Price > 50)
+                                {
+                                    <span class="old-price me-2">@((book.Price * 1.25m).ToString("C"))</span>
+                                }
+                                <span class="price">@book.Price.ToString("C")</span>
+                            </div>
+                            
+                            <div class="mt-auto">
+                                <div class="d-grid gap-2">
+                                    <a href="@Url.Action("Details", "Books", new { id = book.Id })" 
+                                       class="btn btn-primary btn-sm">
+                                        <i class="fas fa-eye me-1"></i>Detaylar
+                                    </a>
+                                    @if (book.StockQuantity > 0)
+                                    {
+                                        <form asp-controller="Cart" asp-action="AddToCart" method="post" style="display: inline;">
+                                            <input type="hidden" name="bookId" value="@book.Id" />
+                                            <input type="hidden" name="quantity" value="1" />
+                                            <button type="submit" class="btn btn-success btn-sm w-100">
+                                                <i class="fas fa-shopping-cart me-1"></i>Sepete Ekle
+                                            </button>
+                                        </form>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="text-center py-5">
+                    <i class="fas fa-book fa-4x text-muted mb-3"></i>
+                    <h3 class="text-muted">Henüz kitap bulunmuyor</h3>
+                    <p class="text-muted">Yakında harika kitaplar eklenecek!</p>
+                </div>
+            </div>
+        }
+    </div>
+    
+    @if (Model != null && Model.Count > 6)
+    {
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <a href="@Url.Action("Index", "Books")" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-arrow-right me-2"></i>Tüm Kitapları Görüntüle
+                </a>
+            </div>
+        </div>
+    }
+</div>
+
+
+<div class="bg-light py-5 mb-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="mb-4">Özel Kampanya</h2>
+                <p class="lead mb-4">100TL üzeri alışverişlerde ücretsiz kargo! Ayrıca yeni üyelere %10 indirim fırsatı.</p>
+                <div class="d-flex gap-3">
+                    <a href="@Url.Action("Register", "Auth")" class="btn btn-primary btn-lg">
+                        <i class="fas fa-user-plus me-2"></i>Üye Ol
+                    </a>
+                    <a href="@Url.Action("Index", "Books")" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-shopping-cart me-2"></i>Alışverişe Başla
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <i class="fas fa-gift fa-6x text-primary opacity-75"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mb-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card bg-primary text-white">
+                <div class="card-body text-center py-5">
+                    <h3 class="mb-3">Bültenimize Katılın</h3>
+                    <p class="mb-4">Yeni kitaplar ve özel kampanyalardan haberdar olun!</p>
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="E-posta adresiniz" aria-label="Email">
+                                <button class="btn btn-light" type="button">
+                                    <i class="fas fa-paper-plane me-2"></i>Abone Ol
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+}
+
+.category-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+</style>
+
+<script>
+function addToFavorites(bookId) {
+    // TODO: Favoriler işlevselliğini uygula
+    alert('Kitap favorilere eklendi!');
+}
+</script>

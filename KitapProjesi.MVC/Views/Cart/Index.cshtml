@@ -1,0 +1,128 @@
+@model List<KitapProjesi.MVC.Models.CartItemViewModel>
+@{
+    ViewData["Title"] = "Sepetim";
+}
+
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <h1 class="text-center">@ViewData["PageTitle"]</h1>
+            <p class="text-center text-muted">@ViewData["Subtitle"]</p>
+        </div>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-triangle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row">
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">
+                            <i class="fas fa-shopping-cart"></i> Sepetim (@ViewBag.TotalItems ürün)
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        @foreach (var item in Model)
+                        {
+                            <div class="row mb-3 border-bottom pb-3">
+                                <div class="col-md-2">
+                                    @if (item.HasPhoto)
+                                    {
+                                        <img src="@Url.Action("GetBookPhoto", "Photos", new { bookId = item.Id })" class="img-fluid rounded" alt="@item.Title" style="height: 100px; object-fit: cover;">
+                                    }
+
+                                    else
+                                    {
+                                        <div class="d-flex align-items-center justify-content-center bg-light rounded" style="height: 100px;">
+                                            <i class="fas fa-book fa-2x text-muted"></i>
+                                        </div>
+                                    }
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="mb-1">@item.Title</h6>
+                                    <p class="text-muted mb-1">@item.Author</p>
+                                    <p class="text-success mb-0"><strong>@item.Price.ToString("C")</strong></p>
+                                </div>
+                                <div class="col-md-2">
+                                    <form asp-action="UpdateQuantity" method="post" class="d-flex align-items-center">
+                                        <input type="hidden" name="bookId" value="@item.Id" />
+                                        <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control form-control-sm" style="width: 60px;" />
+                                        <button type="submit" class="btn btn-sm btn-outline-primary ms-2">
+                                            <i class="fas fa-sync-alt"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                                <div class="col-md-2 text-end">
+                                    <p class="mb-1"><strong>@item.TotalPrice.ToString("C")</strong></p>
+                                    <form asp-action="RemoveFromCart" method="post">
+                                        <input type="hidden" name="bookId" value="@item.Id" />
+                                        <button type="submit" class="btn btn-sm btn-outline-danger">
+                                            <i class="fas fa-trash"></i> Kaldır
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">Sipariş Özeti</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Toplam Ürün:</span>
+                            <span>@ViewBag.TotalItems adet</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span><strong>Toplam Tutar:</strong></span>
+                            <span><strong class="text-success">@ViewBag.TotalAmount.ToString("C")</strong></span>
+                        </div>
+                        <hr />
+                        <a href="@Url.Action("Checkout", "Cart")" class="btn btn-success w-100">
+                            <i class="fas fa-credit-card"></i> Ödemeye Geç
+                        </a>
+                        <a href="@Url.Action("Index", "Books")" class="btn btn-outline-primary w-100 mt-2">
+                            <i class="fas fa-arrow-left"></i> Alışverişe Devam Et
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-shopping-cart fa-3x text-muted mb-3"></i>
+                        <h4>Sepetiniz Boş</h4>
+                        <p class="text-muted">Sepetinizde henüz ürün bulunmuyor.</p>
+                        <a href="@Url.Action("Index", "Books")" class="btn btn-primary">
+                            <i class="fas fa-book"></i> Kitap Alışverişine Başla
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div> 

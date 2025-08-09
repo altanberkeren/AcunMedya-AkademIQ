@@ -1,0 +1,227 @@
+@model List<KitapProjesi.MVC.Models.OrderViewModel>
+@{
+    ViewData["Title"] = "Sipariş Yönetimi";
+}
+
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h1 class="text-center">@ViewData["PageTitle"]</h1>
+            <p class="text-center text-muted">@ViewData["Subtitle"]</p>
+            <div class="alert alert-info text-center">
+                <strong>Toplam @ViewBag.TotalOrders sipariş bulundu. Toplam Gelir: @ViewBag.TotalRevenue.ToString("C")</strong>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0"><i class="fas fa-shopping-cart me-2"></i>Sipariş Listesi</h5>
+                </div>
+                <div class="card-body">
+                    @if (Model != null && Model.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>Sipariş ID</th>
+                                        <th>Müşteri</th>
+                                        <th>Tarih</th>
+                                        <th>Tutar</th>
+                                        <th>Durum</th>
+                                        <th>Ödeme Yöntemi</th>
+                                        <th>İşlemler</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var order in Model)
+                                    {
+                                        <tr>
+                                            <td><strong>#@order.Id</strong></td>
+                                            <td>@order.UserName</td>
+                                            <td>@order.OrderDate.ToString("dd/MM/yyyy HH:mm")</td>
+                                            <td><span class="text-success fw-bold">@order.TotalAmount.ToString("C")</span></td>
+                                            <td>
+                                                <select class="form-select form-select-sm" onchange="updateOrderStatus(@order.Id, this.value)">
+                                                    @if (order.Status == "Pending")
+                                                    {
+                                                        <option value="Pending" selected>Beklemede</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="Pending">Beklemede</option>
+                                                    }
+                                                    @if (order.Status == "Processing")
+                                                    {
+                                                        <option value="Processing" selected>İşleniyor</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="Processing">İşleniyor</option>
+                                                    }
+                                                    @if (order.Status == "Shipped")
+                                                    {
+                                                        <option value="Shipped" selected>Kargoda</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="Shipped">Kargoda</option>
+                                                    }
+                                                    @if (order.Status == "Delivered")
+                                                    {
+                                                        <option value="Delivered" selected>Teslim Edildi</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="Delivered">Teslim Edildi</option>
+                                                    }
+                                                    @if (order.Status == "Cancelled")
+                                                    {
+                                                        <option value="Cancelled" selected>İptal Edildi</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="Cancelled">İptal Edildi</option>
+                                                    }
+                                                </select>
+                                            </td>
+                                            <td>@order.PaymentMethod</td>
+                                            <td>
+                                                <div class="btn-group" role="group">
+                                                    <button class="btn btn-sm btn-outline-primary" 
+                                                            onclick="viewOrderDetails(@order.Id)" 
+                                                            title="Detayları Görüntüle">
+                                                        <i class="fas fa-eye"></i>
+                                                    </button>
+                                                    <button class="btn btn-sm btn-outline-info" 
+                                                            onclick="printOrder(@order.Id)" 
+                                                            title="Yazdır">
+                                                        <i class="fas fa-print"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-5">
+                            <i class="fas fa-shopping-cart fa-4x text-muted mb-3"></i>
+                            <h3 class="text-muted">Henüz sipariş bulunmuyor</h3>
+                            <p class="text-muted">Müşteriler sipariş verdiğinde burada görünecek.</p>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="orderDetailsModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><i class="fas fa-eye me-2"></i>Sipariş Detayları</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="orderDetailsContent">
+                
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                <button type="button" class="btn btn-primary" onclick="printOrderFromModal()">
+                    <i class="fas fa-print me-2"></i>Yazdır
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function updateOrderStatus(orderId, status) {
+    if (confirm('Sipariş durumunu güncellemek istediğinizden emin misiniz?')) {
+        $.ajax({
+            url: '/Admin/UpdateOrderStatus',
+            method: 'POST',
+            data: { 
+                orderId: orderId, 
+                status: status 
+            },
+            success: function() {
+                // Show success message
+                showAlert('Sipariş durumu başarıyla güncellendi.', 'success');
+            },
+            error: function() {
+                showAlert('Sipariş durumu güncellenirken hata oluştu.', 'danger');
+            }
+        });
+    }
+}
+
+function viewOrderDetails(orderId) {
+    $.ajax({
+        url: '/Admin/GetOrderDetails',
+        method: 'GET',
+        data: { id: orderId },
+        success: function(data) {
+            $('#orderDetailsContent').html(data);
+            $('#orderDetailsModal').modal('show');
+        },
+        error: function() {
+            showAlert('Sipariş detayları yüklenirken hata oluştu.', 'danger');
+        }
+    });
+}
+
+function printOrder(orderId) {
+    // Open order details in new window for printing
+    var printWindow = window.open('/Admin/GetOrderDetails/' + orderId, '_blank');
+    printWindow.onload = function() {
+        printWindow.print();
+    };
+}
+
+function printOrderFromModal() {
+    window.print();
+}
+
+function showAlert(message, type) {
+    var alertHtml = `
+        <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+            ${message}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    `;
+    
+    // Insert alert at the top of the container
+    $('.container').prepend(alertHtml);
+    
+    // Auto-dismiss after 3 seconds
+    setTimeout(function() {
+        $('.alert').fadeOut();
+    }, 3000);
+}
+
+// Show success/error messages from TempData
+@if (TempData["SuccessMessage"] != null)
+{
+    <text>
+    showAlert('@TempData["SuccessMessage"]', 'success');
+    </text>
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <text>
+    showAlert('@TempData["ErrorMessage"]', 'danger');
+    </text>
+}
+</script> 

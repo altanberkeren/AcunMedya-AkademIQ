@@ -1,0 +1,688 @@
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/appsettings.Development.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/appsettings.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.deps.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.runtimeconfig.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Azure.Core.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Azure.Identity.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Humanizer.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.ClientModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.CodeDom.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Formats.Asn1.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Security.Permissions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Text.Json.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.AssemblyReference.cache
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfoInputs.cache
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfo.cs
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.CoreCompileInputs.cache
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.build.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.development.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.KitapProjesi.API.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.build.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/scopedcss/bundle/KitapProjesi.API.styles.css
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapPro.297C7991.Up2Date
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/refint/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.genruntimeconfig.cache
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/obj/Debug/net8.0/ref/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/BCrypt.Net-Next.dll
+/Users/altanberkeren/Desktop/KitapProjesi/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/appsettings.Development.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/appsettings.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.deps.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.runtimeconfig.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Azure.Core.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Azure.Identity.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/BCrypt.Net-Next.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Humanizer.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.ClientModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.CodeDom.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Formats.Asn1.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Security.Permissions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Text.Json.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.AssemblyReference.cache
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfoInputs.cache
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfo.cs
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.CoreCompileInputs.cache
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.build.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.development.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.KitapProjesi.API.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.build.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/scopedcss/bundle/KitapProjesi.API.styles.css
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapPro.297C7991.Up2Date
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/refint/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.genruntimeconfig.cache
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/obj/Debug/net8.0/ref/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.staticwebassets.runtime.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/appsettings.Development.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/appsettings.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.staticwebassets.runtime.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.deps.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.runtimeconfig.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Azure.Core.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Azure.Identity.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/BCrypt.Net-Next.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Humanizer.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.ClientModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.CodeDom.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Formats.Asn1.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Security.Permissions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Text.Json.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.AssemblyReference.cache
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfoInputs.cache
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfo.cs
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.CoreCompileInputs.cache
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.build.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.development.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.KitapProjesi.API.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.build.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/scopedcss/bundle/KitapProjesi.API.styles.css
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapPro.297C7991.Up2Date
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/refint/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.genruntimeconfig.cache
+/Users/altanberkeren/Desktop/KitapProjesi Teslim copy/KitapProjesi.API/obj/Debug/net8.0/ref/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/appsettings.Development.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/appsettings.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.staticwebassets.runtime.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.deps.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.runtimeconfig.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Azure.Core.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Azure.Identity.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/BCrypt.Net-Next.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Humanizer.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.ClientModel.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.CodeDom.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Formats.Asn1.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Memory.Data.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Security.Permissions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Text.Json.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.AssemblyReference.cache
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfoInputs.cache
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.AssemblyInfo.cs
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.csproj.CoreCompileInputs.cache
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.sourcelink.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.build.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.development.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.KitapProjesi.API.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.build.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.KitapProjesi.API.props
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/scopedcss/bundle/KitapProjesi.API.styles.css
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapPro.297C7991.Up2Date
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/refint/KitapProjesi.API.dll
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.pdb
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/KitapProjesi.API.genruntimeconfig.cache
+/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/obj/Debug/net8.0/ref/KitapProjesi.API.dll

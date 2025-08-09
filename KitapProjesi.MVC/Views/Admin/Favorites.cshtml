@@ -1,0 +1,100 @@
+@model List<KitapProjesi.MVC.Models.FavoriteViewModel>
+@{
+    ViewData["Title"] = "Favori Yönetimi";
+}
+
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h1 class="text-center">@ViewData["PageTitle"]</h1>
+            <p class="text-center text-muted">@ViewData["Subtitle"]</p>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-12">
+            <a href="@Url.Action("Index", "Admin")" class="btn btn-secondary">
+                <i class="fas fa-arrow-left"></i> Geri Dön
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h5 class="mb-0"><i class="fas fa-heart"></i> Favori Listesi</h5>
+        </div>
+        <div class="card-body">
+            @if (Model != null && Model.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>ID</th>
+                                <th>Kullanıcı</th>
+                                <th>Kitap</th>
+                                <th>Eklenme Tarihi</th>
+                                <th>İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var favorite in Model)
+                            {
+                                <tr>
+                                    <td>@favorite.Id</td>
+                                    <td>@favorite.UserName</td>
+                                    <td>@favorite.BookTitle</td>
+                                    <td>@favorite.AddedDate.ToString("dd/MM/yyyy HH:mm")</td>
+                                    <td>
+                                        <button type="button" class="btn btn-sm btn-danger" onclick="removeFavorite(@favorite.Id, '@favorite.UserName', '@favorite.BookTitle')">
+                                            <i class="fas fa-trash"></i> Kaldır
+                                        </button>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info text-center">
+                    <i class="fas fa-info-circle"></i> Henüz favori bulunmuyor.
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="removeFavoriteModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Favoriyi Kaldır</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Bu favoriyi kaldırmak istediğinizden emin misiniz?</p>
+                <p><strong>Kullanıcı:</strong> <span id="removeFavoriteUserName"></span></p>
+                <p><strong>Kitap:</strong> <span id="removeFavoriteBookTitle"></span></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                <form method="post" action="@Url.Action("RemoveFavorite", "Admin")" style="display: inline;">
+                    <input type="hidden" id="removeFavoriteId" name="favoriteId" />
+                    <button type="submit" class="btn btn-danger">Kaldır</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function removeFavorite(favoriteId, userName, bookTitle) {
+    document.getElementById('removeFavoriteId').value = favoriteId;
+    document.getElementById('removeFavoriteUserName').textContent = userName;
+    document.getElementById('removeFavoriteBookTitle').textContent = bookTitle;
+    new bootstrap.Modal(document.getElementById('removeFavoriteModal')).show();
+}
+</script> 

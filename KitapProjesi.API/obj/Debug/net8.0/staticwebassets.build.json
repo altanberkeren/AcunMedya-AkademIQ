@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "2T19zuaFWxmWgb5NP1Ce3/WHQLPUx/EfexSiwLX4gRE=",
+  "Source": "KitapProjesi.API",
+  "BasePath": "_content/KitapProjesi.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "KitapProjesi.API/wwwroot",
+      "Source": "KitapProjesi.API",
+      "ContentRoot": "/Users/altanberkeren/Desktop/AcunMedya-AkademIQ/KitapProjesi.API/wwwroot/",
+      "BasePath": "_content/KitapProjesi.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}

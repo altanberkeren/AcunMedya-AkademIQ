@@ -1,0 +1,112 @@
+@model KitapProjesi.MVC.Models.BookViewModel
+@{
+    ViewData["Title"] = "Kitap Detayı";
+}
+
+<div class="container">
+    @if (TempData["LastViewedBook"] != null)
+    {
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <i class="fas fa-info-circle"></i> Son görüntülenen kitap: <strong>@TempData["LastViewedBook"]</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                @if (Model.HasPhoto)
+                {
+                    <img src="@Url.Action("GetBookPhoto", "Photos", new { bookId = Model.Id })" class="card-img-top" alt="@Model.Title" style="height: 500px; object-fit: cover;">
+                }
+
+                else
+                {
+                    <div class="card-img-top d-flex align-items-center justify-content-center bg-light" style="height: 500px;">
+                        <i class="fas fa-book fa-4x text-muted"></i>
+                    </div>
+                }
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h1 class="card-title">@ViewData["PageTitle"]</h1>
+                    <h3 class="text-muted">@ViewData["Author"]</h3>
+                    
+                    <hr />
+                    
+                    <div class="row mb-3">
+                        <div class="col-sm-4"><strong>Kategori:</strong></div>
+                        <div class="col-sm-8">@ViewBag.CategoryName</div>
+                    </div>
+                    
+                    <div class="row mb-3">
+                        <div class="col-sm-4"><strong>Fiyat:</strong></div>
+                        <div class="col-sm-8">
+                            <span class="h4 text-success">@Model.Price.ToString("C")</span>
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-3">
+                        <div class="col-sm-4"><strong>Stok Durumu:</strong></div>
+                        <div class="col-sm-8">
+                            @if (Model.StockQuantity > 0)
+                            {
+                                <span class="badge bg-success">@Model.StockQuantity adet mevcut</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">Stokta yok</span>
+                            }
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-3">
+                        <div class="col-sm-4"><strong>Kitap ID:</strong></div>
+                        <div class="col-sm-8">@ViewBag.BookId</div>
+                    </div>
+                    
+                    <hr />
+                    
+                    <h5>Açıklama:</h5>
+                    <p class="card-text">@Model.Description</p>
+                    
+                    <hr />
+                    
+                    <div class="d-grid gap-2">
+                        @if (Model.StockQuantity > 0)
+                        {
+                            <form asp-controller="Cart" asp-action="AddToCart" method="post" style="display: inline;">
+                                <input type="hidden" name="bookId" value="@Model.Id" />
+                                <input type="hidden" name="quantity" value="1" />
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="fas fa-shopping-cart"></i> Sepete Ekle
+                                </button>
+                            </form>
+                        }
+                        <button class="btn btn-outline-danger" onclick="addToFavorites(@Model.Id)">
+                            <i class="fas fa-heart"></i> Favorilere Ekle
+                        </button>
+                        <a href="@Url.Action("Index", "Books")" class="btn btn-outline-primary">
+                            <i class="fas fa-arrow-left"></i> Tüm Kitaplara Dön
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function addToCart(bookId) {
+    // TODO: Sepet işlevselliğini uygula
+    alert('Kitap sepete eklendi!');
+}
+
+function addToFavorites(bookId) {
+    // TODO: Favoriler işlevselliğini uygula
+    alert('Kitap favorilere eklendi!');
+}
+</script> 

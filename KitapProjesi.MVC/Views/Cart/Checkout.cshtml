@@ -1,0 +1,92 @@
+@model List<KitapProjesi.MVC.Models.CartItemViewModel>
+@{
+    ViewData["Title"] = "Ödeme";
+}
+
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <h1 class="text-center">@ViewData["PageTitle"]</h1>
+            <p class="text-center text-muted">@ViewData["Subtitle"]</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-user"></i> Müşteri Bilgileri
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="CompleteOrder" method="post">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="customerName" class="form-label">Ad Soyad *</label>
+                                <input type="text" class="form-control" id="customerName" name="customerName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="customerEmail" class="form-label">E-posta *</label>
+                                <input type="email" class="form-control" id="customerEmail" name="customerEmail" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="shippingAddress" class="form-label">Teslimat Adresi *</label>
+                            <textarea class="form-control" id="shippingAddress" name="shippingAddress" rows="3" required></textarea>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="phone" class="form-label">Telefon</label>
+                                <input type="tel" class="form-control" id="phone" name="phone">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="paymentMethod" class="form-label">Ödeme Yöntemi</label>
+                                <select class="form-control" id="paymentMethod" name="paymentMethod">
+                                    <option value="CreditCard">Kredi Kartı</option>
+                                    <option value="BankTransfer">Banka Havalesi</option>
+                                    <option value="CashOnDelivery">Kapıda Ödeme</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg">
+                                <i class="fas fa-check"></i> Siparişi Tamamla
+                            </button>
+                            <a href="@Url.Action("Index", "Cart")" class="btn btn-outline-secondary">
+                                <i class="fas fa-arrow-left"></i> Sepete Dön
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-shopping-cart"></i> Sipariş Özeti
+                    </h5>
+                </div>
+                <div class="card-body">
+                    @foreach (var item in Model)
+                    {
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>@item.Title (x@item.Quantity)</span>
+                            <span>@item.TotalPrice.ToString("C")</span>
+                        </div>
+                    }
+                    <hr />
+                    <div class="d-flex justify-content-between mb-2">
+                        <span><strong>Toplam Ürün:</strong></span>
+                        <span><strong>@ViewBag.TotalItems adet</strong></span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span><strong>Toplam Tutar:</strong></span>
+                        <span><strong class="text-success">@ViewBag.TotalAmount.ToString("C")</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
